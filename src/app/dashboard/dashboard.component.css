@@ -47,7 +47,6 @@
 .filterDiv {
   display: flex;
   justify-content: center;
-  /* height: 30vh; */
 }
 
 .filterForm {

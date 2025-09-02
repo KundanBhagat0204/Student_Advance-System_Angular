@@ -1,0 +1,87 @@
+.mainDiv {
+  margin: 20px;
+}
+.tableDiv {
+  width: 95%;
+  /* max-height: 400px; */
+  height: 400px;
+  margin: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.tableDash {
+  border: 2px solid black;
+  border-radius: 5px;
+  box-shadow: 1px 1px rgb(74, 69, 69);
+  padding: 15px;
+  margin: 10px;
+  height: 60vh;
+  overflow: scroll;
+}
+
+.drawerbtn {
+  float: inline-end;
+  margin-top: 5px;
+}
+
+.search {
+  float: right;
+  margin-top: 5px;
+}
+
+.searchBtn {
+  float: left;
+  margin-top: 5px;
+}
+
+.searchInput {
+  float: right;
+}
+
+.filterFormWrapper {
+  margin: 20px;
+}
+
+.filterDiv {
+  display: flex;
+  justify-content: center;
+  /* height: 30vh; */
+}
+
+.filterForm {
+  background-color: rgba(212, 212, 212, 0.63);
+  padding: 20px;
+  margin: 20px auto 30px auto;
+  border-radius: 20px;
+  box-shadow: 1px 1px rgb(74, 69, 69);
+  border: 2px solid;
+  max-width: 1000px;
+}
+
+.FormFil {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.FormFil [nz-col] {
+  flex: 1 1 30%;
+  min-width: 250px;
+}
+
+.filterbtn {
+  float: inline-end;
+}
+
+.StudentForm {
+  border: 2px solid;
+  box-shadow: 3px 3px rgb(74, 69, 69);
+  border-radius: 10px;
+}
+
+.formRow {
+  padding: 10px;
+  margin: 15px;
+}

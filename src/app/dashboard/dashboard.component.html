@@ -1,0 +1,375 @@
+<nz-alert
+  *ngIf="showAlert"
+  nzType="warning"
+  nzMessage="Student Name is Required!"
+  nzShowIcon
+  nzCloseable
+  style="margin: 5px; padding: 10px"
+></nz-alert>
+<nz-alert
+  *ngIf="NotFoundAlert"
+  nzType="error"
+  style="color: red"
+  nzMessage="Student Name is not Found!"
+  nzShowIcon
+  nzCloseable
+  style="margin: 5px; padding: 10px"
+></nz-alert>
+<div nz-row [nzGutter]="16">
+  <div class="search" nz-col [nzSpan]="18">
+    <nz-input-group
+      [nzPrefix]="Column"
+      style="width: 440px; float: right; border-radius: 10px"
+    >
+      <input
+        class="searchInput"
+        type="text"
+        style="width: 400px; border-radius: 10px"
+        placeholder="Search Here"
+        nz-input
+        nzSize="large"
+        name="name"
+        id="searchItem"
+        #name="ngModel"
+        [(ngModel)]="SearchData.name"
+      />
+    </nz-input-group>
+    <ng-template #Column>
+      <nz-select [(ngModel)]="searchColumn" nzBorderless>
+        <nz-option nzValue="sid" nzLabel="Student Id"></nz-option>
+        <nz-option nzValue="sn" nzLabel="Student Name"></nz-option>
+        <nz-option nzValue="c" nzLabel="Student Class"></nz-option>
+        <nz-option nzValue="m" nzLabel="Student Marks"></nz-option>
+      </nz-select>
+    </ng-template>
+  </div>
+  <div nz-col [nzSpan]="2">
+    <button
+      nz-button
+      nzShape="circle"
+      nzType="primary"
+      class="searchBtn"
+      nzSize="large"
+      (click)="SearchStudent()"
+    >
+      <span nz-icon nzType="search"></span>
+    </button>
+  </div>
+  <div class="search" nz-col [nzSpan]="2">
+    <button
+      nz-button
+      nzType="primary"
+      (click)="showFilterForm()"
+      nzSize="large"
+      nzShape="circle"
+    >
+      <span nz-icon nzType="filter" nzTheme="outline"></span>
+    </button>
+  </div>
+  <div nz-col [nzSpan]="2" class="drawerbtn">
+    <button
+      nz-button
+      nzType="primary"
+      nzSize="large"
+      nzShape="circle"
+      (click)="showDrawer()"
+    >
+      <span nz-icon nzType="plus"></span>
+    </button>
+    <nz-drawer
+      [nzVisible]="isVisible"
+      nzCloseable="true"
+      [nzPlacement]="'right'"
+      [nzWidth]="550"
+      [nzTitle]="'Add Student'"
+      (nzOnClose)="closeDrawer()"
+    >
+      <form
+        nz-form
+        *nzDrawerContent
+        #StudentForm="ngForm"
+        (ngSubmit)="Add(StudentForm)"
+        class="StudentForm"
+      >
+        <div nz-row [nzGutter]="16" class="formRow">
+          <!-- <div nz-col [nzSpan]="24">
+          <nz-form-item>
+            <nz-form-label
+              nzLabelAlign="left"
+              [nzSpan]="6"
+              nzRequired
+              nzFor="SId"
+              >Student Id</nz-form-label
+            >
+            <nz-form-control nzHasFeedback nzErrorTip="Please Enter Student Id">
+              <input
+                type="text"
+                inputmode="numeric"
+                name="id"
+                nz-input
+                id="SId"
+                #SId="ngModel"
+                [(ngModel)]="StudentFormDetails.id"
+                required
+              />
+            </nz-form-control>
+          </nz-form-item>
+        </div> -->
+          <div nz-col [nzSpan]="24">
+            <nz-form-item>
+              <nz-form-label
+                nzLabelAlign="left"
+                nzRequired
+                nzFor="SName"
+                [nzSpan]="6"
+                >Student Name</nz-form-label
+              >
+              <nz-form-control nzHasFeedback nzErrorTip="Enter Student Name">
+                <input
+                  type="text"
+                  nz-input
+                  name="studentName"
+                  id="SName"
+                  #SName="ngModel"
+                  [(ngModel)]="StudentFormDetails.studentName"
+                  style="border-radius: 5px"
+                />
+              </nz-form-control>
+            </nz-form-item>
+          </div>
+          <div nz-col [nzSpan]="24">
+            <nz-form-item>
+              <nz-form-label
+                [nzSpan]="6"
+                nzLabelAlign="left"
+                nzRequired
+                nzFor="SClass"
+                >Student Class</nz-form-label
+              >
+              <nz-form-control nzHasFeedback nzErrorTip="Enter Student Class">
+                <input
+                  type="text"
+                  nz-input
+                  name="studentClass"
+                  id="SClass"
+                  #SClass="ngModel"
+                  [(ngModel)]="StudentFormDetails.studentClass"
+                  style="border-radius: 5px"
+                />
+              </nz-form-control>
+            </nz-form-item>
+          </div>
+          <div nz-col [nzSpan]="24">
+            <nz-form-item>
+              <nz-form-label
+                nzLabelAlign="left"
+                [nzSpan]="6"
+                nzRequired
+                nzFor="marks"
+                >Student Marks</nz-form-label
+              >
+              <nz-form-control nzHasFeedback nzErrorTip="Enter Student Marks">
+                <input
+                  type="number"
+                  nz-input
+                  name="marks"
+                  id="SMarks"
+                  #SMarks="ngModel"
+                  [(ngModel)]="StudentFormDetails.marks"
+                  style="border-radius: 5px"
+                />
+              </nz-form-control>
+            </nz-form-item>
+          </div>
+          <div nz-col [nzSpan]="24">
+            <button
+              nz-button
+              nzType="primary"
+              style="float: inline-end; border-radius: 5px"
+            >
+              Submit
+            </button>
+          </div>
+        </div>
+      </form>
+    </nz-drawer>
+  </div>
+</div>
+
+<div class="filterDiv">
+  <div class="filterForm" nz-row *ngIf="showForm">
+    <form nz-form [nzLayout]="'inline'" class="FormFil" (ngSubmit)="onSubmit()">
+      <div nz-col [nzSpan]="8">
+        <nz-form-item>
+          <nz-form-label nzFor="studentName">Student Name</nz-form-label>
+          <nz-form-control>
+            <input
+              type="text"
+              nz-input
+              name="sn"
+              id="studentName"
+              #name="ngModel"
+              placeholder="Enter Student Name"
+              [(ngModel)]="FilterForm.sn"
+              style="border-radius: 5px"
+            />
+          </nz-form-control>
+        </nz-form-item>
+      </div>
+      <div nz-col [nzSpan]="8">
+        <nz-form-item>
+          <nz-form-label nzFor="studentClass">Student Class</nz-form-label>
+          <nz-form-control>
+            <!-- <input
+              type="text"
+              nz-input
+              name="studentClass"
+              id="studentClass"
+              placeholder="Enter Student Class"
+              #studentClass="ngModel"
+              [(ngModel)]="FilterForm.studentClass"
+              style="border-radius: 5px"
+            /> -->
+            <nz-select
+              [(ngModel)]="FilterForm.c"
+              nzAllowClear
+              nzPlaceHolder="Select Student Class"
+              name="c"
+              id="SClass"
+              #studentClass="ngModel"
+              style="border-radius: 7px"
+            >
+              <nz-option-group nzLabel="Bsc">
+                <nz-option nzValue="FYBsc" nzLabel="FY"></nz-option>
+                <nz-option nzValue="SYBSC" nzLabel="SY"></nz-option>
+                <nz-option nzValue="TYBsc" nzLabel="TY"></nz-option>
+              </nz-option-group>
+              <nz-option-group nzLabel="BCom">
+                <nz-option nzValue="FYBCom" nzLabel="FY"></nz-option>
+                <nz-option nzValue="SYBCom" nzLabel="SY"></nz-option>
+                <nz-option nzValue="TYBCom" nzLabel="TY"></nz-option>
+              </nz-option-group>
+              <nz-option-group nzLabel="BA">
+                <nz-option nzValue="FYBa" nzLabel="FY"></nz-option>
+                <nz-option nzValue="SYBa" nzLabel="SY"></nz-option>
+                <nz-option nzValue="TYBa" nzLabel="TY"></nz-option>
+              </nz-option-group>
+            </nz-select>
+          </nz-form-control>
+        </nz-form-item>
+      </div>
+      <div nz-col [nzSpan]="8">
+        <nz-form-item>
+          <nz-form-label nzFor="marks">Student Marks</nz-form-label>
+          <nz-form-control>
+            <input
+              type="text"
+              nz-input
+              placeholder="Enter Marks"
+              inputmode="numeric"
+              name="m"
+              id="marks"
+              #marks="ngModel"
+              [(ngModel)]="FilterForm.m"
+              style="border-radius: 5px"
+            />
+          </nz-form-control>
+        </nz-form-item>
+      </div>
+      <div nz-col [nzSpan]="24">
+        <nz-form-item>
+          <nz-form-control>
+            <button
+              nz-button
+              style="border-radius: 5px"
+              class="filterbtn"
+              nzType="primary"
+            >
+              Submit
+            </button>
+          </nz-form-control>
+        </nz-form-item>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="tableDiv">
+  <div>
+    <nz-spin [nzSpinning]="isSpin">
+      <nz-table
+        #StudentTable
+        [nzShowPagination]="true"
+        [nzShowSizeChanger]="true"
+        [nzPageSize]="10"
+        [nzPageSizeOptions]="[10, 20, 25, 30, 40, 50]"
+        [nzData]="tableData"
+        nzBordered
+        class="tableDash"
+        nzSize="middle"
+      >
+        <thead>
+          <tr>
+            <th
+              nzColumnKey="sid"
+              [nzShowSort]="true"
+              [nzSortFn]="true"
+              [nzSortDirections]="['ascend', 'descend']"
+              (nzSortOrderChange)="onSortAuto($any($event), 'sid')"
+            >
+              Student Id
+            </th>
+            <th
+              nzColumnKey="sn"
+              [nzShowSort]="true"
+              [nzSortFn]="true"
+              [nzSortDirections]="['ascend', 'descend']"
+              (nzSortOrderChange)="onSortAuto($event, 'sn')"
+            >
+              Student Name
+            </th>
+            <th
+              nzColumnKey="c"
+              [nzShowSort]="true"
+              [nzSortFn]="true"
+              [nzSortDirections]="['ascend', 'descend']"
+              (nzSortOrderChange)="onSortAuto($event, 'c')"
+            >
+              Student Class
+            </th>
+            <th
+              nzColumnKey="m"
+              [nzShowSort]="true"
+              [nzSortFn]="true"
+              (nzSortOrderChange)="onSortAuto($event, 'm')"
+            >
+              Student Marks
+            </th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let stu of StudentTable.data">
+            <td>{{ stu.sid }}</td>
+            <td>{{ stu.sn }}</td>
+            <td>{{ stu.c }}</td>
+            <td>{{ stu.m }}</td>
+            <td>
+              <button
+                nz-button
+                nzType="primary"
+                nzDanger
+                (click)="Delete(stu.sid)"
+              >
+                Delete
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </nz-table>
+      <!-- <div *ngIf="!isSpin && filteredList.length === 0" class="mt-3">
+        No users found.
+      </div> -->
+    </nz-spin>
+  </div>
+</div>

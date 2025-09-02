@@ -1,0 +1,790 @@
+{
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27176,27177,27178,27179,27180,27181,27182",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27183,27184,27185,27186,27187,27188,27189",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27190,27191,27192,27193,27194,27195,27196",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27197,27198,27199,27200,27201,27202,27203",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27204,27205,27206,27207,27208,27209,27210",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27211,27212,27213,27214,27215,27216,27217",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27218,27219,27220,27221,27222,27223,27224",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27225,27226,27227,27228,27229,27230,27231",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27232,27233,27234,27235,27236,27237,27238",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  },
+  {
+    "VENUE_STATE_ID": 1,
+    "EVENT_DETAIL_ID": "68ad7f033fad873f2de766ac",
+    "TICKETS": [
+      {
+        "TYPE": "Audience",
+        "PRICE": 600,
+        "QUANTITY": 7,
+        "BF": "20",
+        "BT": "R"
+      }
+    ],
+    "HOISTING_TYPE": "C",
+    "EVENT_TICKET_BOOKING_ID": 278,
+    "NO_OF_SEATS": 7,
+    "SEAT_NUMBERS": "0-0-0,0-0-1,0-0-2,0-0-3,0-0-4,0-0-5,0-0-6",
+    "SEAT_IDS": "27239,27240,27241,27242,27243,27244,27245",
+    "TEMP_UNIQUE_ID": "8",
+    "SESSION_ID": "8",
+    "TICKETS_CHARTED": [
+      {
+        "SEAT_NUMBERS": [
+          {
+            "seat": "A1",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A2",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A3",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A4",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A5",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A6",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          },
+          {
+            "seat": "A7",
+            "price": 300,
+            "booking_fee_type": "R",
+            "booking_fee": 20
+          }
+        ],
+        "TYPE": "Audience",
+        "QUANTITY": 7
+      }
+    ],
+    "IS_PLAN_USED": false,
+    "PLAN_ID": null,
+    "USER_ID": "",
+    "VENUE_ID": "68ad7c4fe7fb648403000640",
+    "EVENT_ID": "68ad7e8be7fb6484030006c7",
+    "SHOW_TIME": "15:00:00",
+    "SHOW_DATE": "2025-08-31",
+    "USER_RESERVED_TICKET_COUNT": 0,
+    "CLIENT_ID": 1
+  }

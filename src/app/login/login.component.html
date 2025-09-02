@@ -1,0 +1,139 @@
+<div class="loginDiv">
+  <div class="form">
+    <div nz-row [nzGutter]="[12]" [nzAlign]="'middle'">
+      <div class="logo" nz-col [nzSpan]="24">
+        <img src="assets\Student.jpg" alt="student" class="image" />
+      </div>
+    </div>
+    <div>
+      <h1 nz-typography style="text-align: center">Login Form</h1>
+
+      <form nz-form #LoginForm="ngForm" (ngSubmit)="Login(LoginForm)">
+        <div nz-row [nzGutter]="[16]" [nzAlign]="'middle'">
+          <div nz-col [nzSpan]="22">
+            <nz-form-item>
+              <nz-form-label
+                nzLabelAlign="left"
+                nzNoColon
+                nzRequired
+                [nzSpan]="6"
+                style="margin-right: 5px"
+                nzFor="studentEmail"
+                >Email Id</nz-form-label
+              >
+              <nz-form-control nzHasFeedback [nzErrorTip]="EmailErr">
+                <nz-input-group [nzPrefix]="prefixIcon">
+                  <input
+                    type="email"
+                    nz-input
+                    nzSize="large"
+                    style="width: 100%"
+                    name="studentEmail"
+                    id="studentEmail"
+                    #studentEmail="ngModel"
+                    [(ngModel)]="studentDetails.email"
+                    required
+                    email
+                    placeholder="Enter Student Email Id"
+                    style="border-radius: 5px"
+                  />
+                </nz-input-group>
+                <ng-template #prefixIcon>
+                  <span nz-icon nzType="mail"></span>
+                </ng-template>
+              </nz-form-control>
+            </nz-form-item>
+
+            <ng-template #EmailErr>
+              <!--  -->
+              <ng-container
+                *ngIf="studentEmail?.invalid && studentEmail?.touched"
+              >
+                <ng-container *ngIf="studentEmail?.hasError('required')">
+                  Please Enter Student Email
+                </ng-container>
+                <ng-container *ngIf="studentEmail?.hasError('email')">
+                  Please Enter Correct Email
+                </ng-container>
+              </ng-container>
+            </ng-template>
+          </div>
+          <div nz-col [nzSpan]="22">
+            <nz-form-item>
+              <nz-form-label
+                nzLabelAlign="left"
+                nzNoColon
+                [nzSpan]="6"
+                style="margin-right: 5px"
+                nzRequired
+                nzFor="studentPassword"
+                >Password</nz-form-label
+              >
+              <nz-form-control nzHasFeedback [nzErrorTip]="PasswordErr">
+                <nz-input-group [nzPrefix]="prefix" [nzSuffix]="suffix">
+                  <input
+                    [type]="passwordVisible ? 'text' : 'password'"
+                    nz-input
+                    nzSize="large"
+                    name="studentPassword"
+                    id="studentPassword"
+                    #studentPassword="ngModel"
+                    [(ngModel)]="studentDetails.password"
+                    required
+                    placeholder="Enter Student Password"
+                    minlength="6"
+                    maxlength="15"
+                    style="width: 100%; border-radius: 5px"
+                  />
+                </nz-input-group>
+                <ng-template #prefix>
+                  <span nz-icon nzType="lock"></span>
+                </ng-template>
+                <ng-template #suffix>
+                  <span
+                    nz-icon
+                    [nzType]="passwordVisible ? 'eye' : 'eye-invisible'"
+                    (click)="passwordVisible = !passwordVisible"
+                  ></span>
+                </ng-template>
+              </nz-form-control>
+            </nz-form-item>
+            <ng-template #PasswordErr>
+              <ng-container
+                *ngIf="studentPassword?.invalid && studentPassword?.touched"
+              >
+                <ng-container *ngIf="studentPassword?.hasError('required')">
+                  Please Enter Student Password
+                </ng-container>
+                <ng-container *ngIf="studentPassword?.hasError('minlength')">
+                  Password Must Be Greater than 6
+                </ng-container>
+              </ng-container>
+            </ng-template>
+          </div>
+          <div nz-col [nzSpan]="24">
+            <nz-form-item>
+              <nz-form-control>
+                <a routerLink="/signup">New User ? </a>
+                <a
+                  routerLink="/forget"
+                  style="float: inline-end; margin-right: 10px"
+                  >Forget Password ?</a
+                >
+              </nz-form-control>
+            </nz-form-item>
+          </div>
+          <div>
+            <nz-form-item>
+              <nz-form-control>
+                <button nz-button nzType="primary" nzShape="round" class="btn">
+                  Login
+                </button>
+              </nz-form-control>
+            </nz-form-item>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

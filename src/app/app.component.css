@@ -1,0 +1,15 @@
+ul,
+li {
+  background-color: rgb(201, 201, 254);
+  text-decoration: none;
+  list-style: none;
+}
+
+::ng-deep .content {
+  background-color: white;
+}
+
+:host ::ng-deep .ant-row {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}

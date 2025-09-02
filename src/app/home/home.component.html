@@ -1,0 +1,127 @@
+<nz-layout class="layout-background">
+  <nz-layout>
+    <nz-header class="header">
+      <div>
+        <img
+          src="/assets/Student.jpg"
+          alt="Student"
+          class="logo"
+          style="border-radius: 5px"
+        />
+        <span
+          nz-icon
+          class="trigger"
+          [nzType]="isCollapsed ? 'menu-unfold' : 'menu-fold'"
+          (click)="toggle()"
+        ></span>
+
+        <nz-avatar
+          [nzSize]="48"
+          [nzIcon]="'user'"
+          (click)="showModal()"
+          class="mainAvatar"
+        ></nz-avatar>
+
+        <nz-modal
+          [(nzVisible)]="isVisible"
+          [nzTitle]="nzModalTitle"
+          (nzOnOk)="cancelModal()"
+          [nzClosable]="false"
+          [nzOkText]="'Close'"
+          [nzCancelText]="null"
+          nzCentered="true"
+          nzWidth="420"
+        >
+          <ng-container *nzModalContent>
+            <div style="text-align: center; padding: 16px">
+              <nz-avatar
+                [nzSize]="64"
+                [nzIcon]="'user'"
+                style="margin-bottom: 12px; background-color: #1890ff"
+              ></nz-avatar>
+
+              <h2 style="margin: 12px 0">
+                Hello, <span style="color: #1890ff">Admin</span> 👋
+              </h2>
+              <p style="color: #555">We’re glad to see you back!</p>
+
+              <button
+                nz-button
+                [nzLoading]="loading"
+                nzDanger
+                (click)="logOut()"
+                class="logoutbtn"
+                style="margin-top: 16px; border-radius: 8px"
+              >
+                <i nz-icon nzType="logout" nzTheme="outline"></i>
+                Log Out
+              </button>
+            </div>
+          </ng-container>
+        </nz-modal>
+
+        <ng-template #nzModalTitle>
+          <h3
+            nz-typography
+            nzType="success"
+            style="margin: 0; font-weight: 600"
+          >
+            🎉 Welcome, Admin !
+          </h3>
+        </ng-template>
+      </div>
+    </nz-header>
+  </nz-layout>
+  <nz-layout>
+    <nz-sider
+      nzCollapsible
+      [(nzCollapsed)]="isCollapsed"
+      [nzCollapsedWidth]="72"
+      nzWidth="220px"
+      [nzTrigger]="null"
+    >
+      <ul nz-menu nzTheme="dark" nzMode="inline" style="margin-top: 25px">
+        <li nz-menu-item routerLink="/login">
+          <span nz-icon nzType="login" style="margin-right: 17px"></span>
+          <span>Login</span>
+        </li>
+        <li nz-menu-item routerLink="/home/dashboard">
+          <span nz-icon nzType="dashboard" style="margin-right: 17px"></span>
+          <span>Dashboard</span>
+        </li>
+      </ul>
+    </nz-sider>
+    <nz-content class="content">
+      <!-- <app-dashboard></app-dashboard> -->
+      <router-outlet></router-outlet>
+    </nz-content>
+  </nz-layout>
+  <nz-footer class="footer">
+    <div class="footercontent">
+      <nz-space nzDirection="horizontal" class="footer-space">
+        <img
+          *nzSpaceItem
+          src="/assets/Student.jpg"
+          alt="Student Logo"
+          class="logofooter"
+          style="border-radius: 7px"
+        />
+        <p
+          *nzSpaceItem
+          style="margin-top: 10px"
+          nz-typography
+          nzType="warning"
+          class="copyright"
+        >
+          Copyright &copy; {{ currentYear }} - All right reserved
+        </p>
+        <div *nzSpaceItem class="footerIcon">
+          <span nz-icon nzType="facebook" nzTheme="fill"></span>
+          <span nz-icon nzType="github" nzTheme="fill"></span>
+          <span nz-icon nzType="youtube" nzTheme="fill"></span>
+          <span nz-icon nzType="instagram" nzTheme="fill"></span>
+        </div>
+      </nz-space>
+    </div>
+  </nz-footer>
+</nz-layout>
